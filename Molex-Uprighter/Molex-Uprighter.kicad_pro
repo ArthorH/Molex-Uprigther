@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.6,
-          "height": 2.0,
-          "width": 0.9
+          "drill": 0.8,
+          "height": 1.27,
+          "width": 2.54
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.1
+          "min_clearance": 0.5
         }
       },
       "diff_pair_dimensions": [],
@@ -450,7 +450,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "XT60-Right-Angle-adapter.kicad_pro",
+    "filename": "Molex-Uprighter.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -489,7 +489,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "Footprint - KiCAD/XT60-RightAngle-STEP/XT60-Right-Angle-adapter.step",
+      "step": "../KiCad-Footprint/3D-Model/Molex-Uprighter.step",
       "svg": "",
       "vrml": ""
     },
@@ -610,7 +610,7 @@
   },
   "sheets": [
     [
-      "b3b28ea3-322b-4054-928b-8285c673bbdd",
+      "578b2197-9d57-4921-85e6-c0014838121c",
       "Root"
     ]
   ],

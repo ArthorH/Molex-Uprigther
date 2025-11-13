@@ -2,16 +2,8 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "b3b28ea3-322b-4054-928b-8285c673bbdd")
+	(uuid "578b2197-9d57-4921-85e6-c0014838121c")
 	(paper "A4")
-	(title_block
-		(title "XT60 Right Angle Adapter")
-		(date "2025-09-12")
-		(rev "A")
-		(company "ModuCard")
-		(comment 1 "Artem Horiunov")
-		(comment 2 "Designed in Poland")
-	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
 			(pin_names
@@ -166,6 +158,251 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_01x04_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04_Pin"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x04_Pin_1_1"
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -473,132 +710,206 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Instructions\n\n    Combine Dry Ingredients: In a medium bowl, \n    whisk together the flour, baking soda, and salt. Set aside.\n\n    Cream Butter and Sugars: In a large bowl using a handheld \n    or stand mixer, beat the softened butter, brown sugar, and\n    granulated sugar together on medium speed until the mixture \n    is light, fluffy, and pale in color (about 2-3 minutes).\n\n    Add Eggs and Vanilla: Add the egg, egg yolk, and vanilla extract.\n    Beat on low speed until just combined, scraping down the sides of \n    the bowl as needed. Do not overmix.\n\n    Add Flour Mixture: With the mixer on low speed, gradually add\n    the dry ingredients to the wet ingredients. Mix until just combined.\n    Overmixing the flour will result in tougher cookies.\n\n    Fold in Chocolate Chips: Gently fold in the chocolate chips with\n    a spatula.\n\n    Chill the Dough (Crucial Step!): Cover the dough tightly and\n    chill it in the refrigerator for at least 30 minutes. For best\n    results and a deeper, more caramel-like flavor, chill for up to\n    24 hours. Chilling prevents the cookies from spreading too much \n    and intensifies the flavor.\n\n    Preheat Oven: When you're ready to bake, preheat your oven\n    to 375∘F (190∘C). Line two large baking sheets with parchment paper.\n\n    Scoop the Dough: Scoop and roll balls of dough, about 1.5\n    tablespoons each, and place them 2-3 inches apart on the prepared\n    baking sheets.\n\n    Bake: Bake one sheet at a time for 10-12 minutes, or until the\n    edges are lightly golden brown and the centers look slightly \n    underdone. The cookies will continue to cook on the hot pan after\n    you remove them.\n\n    Cool: Let the cookies cool on the baking sheet for 5 minutes. This\n    allows them to set. Then, transfer them to a wire rack to cool\n    completely."
-		(exclude_from_sim no)
-		(at 204.724 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "05e78046-0182-40e2-af2d-648e9f400ccd")
-	)
-	(text "The Ultimate Soft & Chewy Chocolate Chip Cookies\n\nThis recipe uses a higher ratio of brown sugar to white \nsugar and an extra egg yolk to ensure a soft, moist, and\n chewy texture that lasts for days. Chilling the dough is \nthe secret to thick cookies with a deeper flavor.\n\nYields: About 2 dozen (24) cookies\nPrep time: 15 minutes\nChill time: 30 minutes to 24 hours\nBake time: 10-12 minutes\n\nIngredients\n\n    241​ cups (280g) All-Purpose Flour\n\n    1 teaspoon Baking Soda\n\n    1 teaspoon Salt\n\n    1 cup (225g or 2 sticks) Unsalted Butter, softened to room \n    temperature\n\n    43​ cup (165g) packed Light or Dark Brown Sugar\n\n    21​ cup (100g) Granulated Sugar\n\n    1 large Egg + 1 Egg Yolk, at room temperature\n\n    2 teaspoons Pure Vanilla Extract\n\n    2 cups (340g) Semi-Sweet Chocolate Chips or Chunks\n\nEquipment\n\n    Mixing bowls\n\n    Whisk\n\n    Electric mixer (stand or handheld) or a spatula\n\n    Baking sheets\n\n    Parchment paper or a silicone baking mat\n\n    Wire cooling rack\n\n    Cookie scoop (optional, but recommended for uniform cookies)"
-		(exclude_from_sim no)
-		(at 136.398 75.946 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "631eba73-3313-43c1-9c5a-faaf03f50b24")
-	)
 	(junction
-		(at 93.98 88.9)
+		(at 130.81 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "14e17b22-805b-483c-914f-b88740874a4b")
+		(uuid "086fb741-4d3b-4895-b7c9-1d2d1a358ce1")
 	)
 	(junction
-		(at 93.98 83.82)
+		(at 130.81 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5415803d-8797-4128-b4f7-493df042b58c")
+		(uuid "721979c5-329f-402d-be64-e1c8c8f36dc5")
 	)
 	(junction
-		(at 93.98 86.36)
+		(at 130.81 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ad5dbd2c-0eac-4e1d-b24d-1962f672324a")
+		(uuid "9f14ef03-6c21-4fae-b521-b8e43fab9a92")
 	)
 	(wire
 		(pts
-			(xy 93.98 86.36) (xy 93.98 88.9)
+			(xy 110.49 87.63) (xy 116.84 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "150dc0bb-9740-4bca-9100-fff34d32fb6f")
+		(uuid "20617ce8-a39d-481f-a66f-55d40a310004")
 	)
 	(wire
 		(pts
-			(xy 93.98 83.82) (xy 93.98 86.36)
+			(xy 110.49 71.12) (xy 116.84 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "370b7106-a03d-40d7-b396-1ccc416b49f4")
+		(uuid "2240ac14-da35-413b-97d5-e4070f89ea94")
 	)
 	(wire
 		(pts
-			(xy 93.98 88.9) (xy 93.98 91.44)
+			(xy 130.81 85.09) (xy 130.81 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "411d8b29-d32d-4f1e-a25d-50e7eab776ec")
+		(uuid "61d0755c-e04d-41c0-8f81-df12c9408209")
 	)
 	(wire
 		(pts
-			(xy 63.5 83.82) (xy 93.98 83.82)
+			(xy 110.49 76.2) (xy 116.84 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b61cd5fb-f12a-40b7-8bee-a5e96a200c5d")
+		(uuid "702a3d02-753a-4279-bf6c-32cc9b4d2e7e")
 	)
 	(wire
 		(pts
-			(xy 63.5 81.28) (xy 72.39 81.28)
+			(xy 110.49 68.58) (xy 116.84 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cfacc862-496d-4ca2-91ea-6df0bce5077a")
+		(uuid "7b57f699-d01f-4623-9c53-83fe251186c0")
 	)
-	(label "V+"
-		(at 72.39 83.82 0)
+	(wire
+		(pts
+			(xy 128.27 92.71) (xy 130.81 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f0a1e1a-a505-414f-83b5-110f79649b2c")
+	)
+	(wire
+		(pts
+			(xy 110.49 73.66) (xy 116.84 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90bba19d-1eb0-4d45-bcc3-ff6328d24b99")
+	)
+	(wire
+		(pts
+			(xy 110.49 85.09) (xy 116.84 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5c2174a-6e54-4f3e-94b3-c159188c53dd")
+	)
+	(wire
+		(pts
+			(xy 130.81 90.17) (xy 130.81 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3e7e9c6-cdfc-4e09-8280-0d9c77553853")
+	)
+	(wire
+		(pts
+			(xy 130.81 87.63) (xy 130.81 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d88aaef3-5efd-4fe5-b719-e758df228446")
+	)
+	(label "V_HV_+"
+		(at 116.84 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "64151f8a-9f55-4f5f-96f3-5bada433a7ad")
+		(uuid "26fd2a78-499f-4643-a9a1-93fb1443ef0d")
 	)
-	(label "V-"
-		(at 72.39 81.28 0)
+	(label "V_LV_-"
+		(at 116.84 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "95efca00-0d88-4da3-936f-1c4b26a0bc91")
+		(uuid "34a062a5-d5de-48fc-aea6-d1ff5f6feab5")
+	)
+	(label "GPIO2"
+		(at 116.84 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "83d42363-2050-4c7e-ad5c-b49ac66757e2")
+	)
+	(label "V_HV_-"
+		(at 116.84 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8bba5987-d6ca-47b9-b15e-30e1989da32b")
+	)
+	(label "V_LV_-"
+		(at 128.27 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9ce56367-f0cc-494c-8bb3-507c406f718b")
+	)
+	(label "V_LV_+"
+		(at 116.84 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5870a64-4d1f-4e50-a69b-b4a0cd3dff6a")
+	)
+	(label "GPIO1"
+		(at 116.84 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc80cf9f-155e-44c2-a338-a2c103c8777a")
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x04")
-		(at 99.06 86.36 0)
+		(at 135.89 87.63 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6ead2842-b1e6-4d92-bbc0-a93df712c427")
+		(uuid "1f83f7e1-c939-4a47-bbb5-ff4029f23940")
 		(property "Reference" "J2"
-			(at 101.6 86.3599 0)
+			(at 138.43 87.6299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -607,7 +918,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x04"
-			(at 101.6 88.8999 0)
+			(at 138.43 90.1699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -616,7 +927,7 @@
 			)
 		)
 		(property "Footprint" "Screw-terminal:TH-4_L11.4-W8.3_TTR34083132-1140"
-			(at 99.06 86.36 0)
+			(at 135.89 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -625,7 +936,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 99.06 86.36 0)
+			(at 135.89 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -634,7 +945,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 99.06 86.36 0)
+			(at 135.89 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -643,20 +954,20 @@
 			)
 		)
 		(pin "3"
-			(uuid "f17b5cf1-1620-430f-87a4-1c0b8a81c183")
+			(uuid "692c99a6-c4fb-4cc6-9089-c05b10e7581c")
 		)
 		(pin "2"
-			(uuid "db7a946c-f886-41e8-9747-3acf40b9d3ff")
+			(uuid "b615a883-7e7a-4bdf-89b8-f2946f507690")
 		)
 		(pin "1"
-			(uuid "afbfcb8f-1735-43a6-9e21-365744645310")
+			(uuid "6da7dddb-cc4a-421f-bfc3-2398def029ed")
 		)
 		(pin "4"
-			(uuid "8b7c4be0-3c62-42ba-9f69-ccbb791a145c")
+			(uuid "5e02dd59-e99d-4dd5-9f75-9c9b7e91aa82")
 		)
 		(instances
-			(project ""
-				(path "/b3b28ea3-322b-4054-928b-8285c673bbdd"
+			(project "Molex-Uprighter"
+				(path "/578b2197-9d57-4921-85e6-c0014838121c"
 					(reference "J2")
 					(unit 1)
 				)
@@ -664,33 +975,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 58.42 81.28 0)
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 105.41 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c790c020-e612-4b9a-9548-b06509a57bef")
+		(uuid "4249048a-ca0d-4585-b916-9dbae683e180")
 		(property "Reference" "J1"
-			(at 59.055 76.2 0)
+			(at 106.045 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "XT60"
-			(at 59.055 78.74 0)
+		(property "Value" "Molex-Micro-fit-2x2"
+			(at 106.045 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal"
-			(at 58.42 81.28 0)
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal"
+			(at 105.41 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -699,7 +1010,81 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 58.42 81.28 0)
+			(at 105.41 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 105.41 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "736ecb89-a2dc-4610-868c-f4b13e69658f")
+		)
+		(pin "2"
+			(uuid "00a81c2d-e8d7-4432-91aa-3efa046cd12d")
+		)
+		(pin "4"
+			(uuid "ca374a8b-2ad6-4cde-bf21-a4c3e6ccb90f")
+		)
+		(pin "1"
+			(uuid "25746250-d006-4ff1-9348-4ba88edfcaf8")
+		)
+		(instances
+			(project ""
+				(path "/578b2197-9d57-4921-85e6-c0014838121c"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 105.41 87.63 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b1992e1e-06fa-4375-93f9-dd6f56dbf56e")
+		(property "Reference" "J3"
+			(at 106.045 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Molex-Micro-fit-2x1"
+			(at 106.045 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43045-0200_2x01_P3.00mm_Horizontal"
+			(at 105.41 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 105.41 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -708,7 +1093,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 58.42 81.28 0)
+			(at 105.41 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -717,15 +1102,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "102acba8-b6a0-4ca9-8c1d-6b6bbe0090ca")
+			(uuid "f4bcfd32-1e51-4146-9152-26042f3d9654")
 		)
 		(pin "2"
-			(uuid "8a346b7a-2959-4077-a6e0-243b7b22e4e1")
+			(uuid "05baf692-1ce2-44cf-aba3-42e7b1c4e478")
 		)
 		(instances
 			(project ""
-				(path "/b3b28ea3-322b-4054-928b-8285c673bbdd"
-					(reference "J1")
+				(path "/578b2197-9d57-4921-85e6-c0014838121c"
+					(reference "J3")
 					(unit 1)
 				)
 			)

@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Screw-terminal")(type "KiCad")(uri "F:/Projects/Molex-Uprigther/Lib/Screw-terminal.pretty")(options "")(descr ""))
+  (lib (name "Molex-UP-righter")(type "KiCad")(uri "F:/Projects/Molex-Uprigther/KiCad-Footprint/Molex-UP-righter.pretty")(options "")(descr ""))
+)

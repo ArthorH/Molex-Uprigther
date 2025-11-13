@@ -1,7 +1,0 @@
-(fp_lib_table
-  (version 7)
-  (lib (name "Lib")(type "KiCad")(uri "${KIPRJMOD}/Lib.pretty")(options "")(descr ""))
-  (lib (name "Library")(type "KiCad")(uri "${KIPRJMOD}/Lib/Screw-terminal.pretty/Library.pretty")(options "")(descr ""))
-  (lib (name "Screw-terminal")(type "KiCad")(uri "${KIPRJMOD}/Lib/Screw-terminal.pretty")(options "")(descr ""))
-  (lib (name "XT60-RightAngle")(type "KiCad")(uri "${KIPRJMOD}/Footprint - KiCAD/XT60-RightAngle.pretty")(options "")(descr ""))
-)
