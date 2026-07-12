@@ -7,4 +7,7 @@
 
 # I want to stonks my molex but im afraid i dont know how:
 There is nothing to be afraid of!
-Footprint for KiCad included!
+Footprint for KiCad included! Just include footprint into your project and add 6 pin connector to schematic. It's that easy!
+
+<img width="300" height="225" alt="image" src="https://github.com/user-attachments/assets/ba5a9acb-f92f-4384-af6a-ed9b54d079a0" />
+
